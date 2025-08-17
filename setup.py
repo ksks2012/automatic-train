@@ -9,6 +9,9 @@ setup(name="automatic-train",
 		description="",
 		packages=find_packages(),
 		install_requires=[
+            "numpy>=2.3.2, < 3.0.0",
+            "matplotlib>=3.10.5, < 4.0.0",
+            "pytest>=8.4.1, < 9.0.0",
 		],
 		entry_points={
 		},
